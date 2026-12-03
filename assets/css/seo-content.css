@@ -151,6 +151,25 @@
 @media (max-width: 600px) {
   .blog-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .blog-card {
+    width: 100%;
+  }
+  .blog-content {
+    min-height: 0;
+  }
+  .blog-content > a {
+    align-self: flex-start;
+    min-height: 44px;
+  }
+}
+@media (max-width: 360px) {
+  .blog-content {
+    padding: 16px;
+  }
+  .blog-meta {
+    font-size: 0.76rem;
   }
 }
 @media (max-width: 560px) {
