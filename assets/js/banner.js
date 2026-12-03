@@ -3,10 +3,10 @@
 const $ = window.Phonosell.$;
 /* ---------- Banner slider ---------- */
 const SL=[
-  {image:'banner_1.jpeg',alt:'Turn your old devices into instant cash with instant payouts at the best price.',cta:['Get an instant quote','#quote']},
-  {image:'banner_2.jpeg',alt:'Turn your old devices into instant cash with instant payouts at the best price.',cta:['Get an instant quote','#quote']},
-  {image:'banner_3.jpeg',alt:'',cta:['Get an instant quote','#quote']},
-  {image:'banner_4.jpeg',alt:'',cta:['Get an instant quote','#quote']}
+  {image:'assets/images/banners/banner_1.jpeg',alt:'Turn your old devices into instant cash with instant payouts at the best price.',cta:['Get an instant quote','#quote']},
+  {image:'assets/images/banners/banner_2.jpeg',alt:'Turn your old devices into instant cash with instant payouts at the best price.',cta:['Get an instant quote','#quote']},
+  {image:'assets/images/banners/banner_3.jpeg',alt:'',cta:['Get an instant quote','#quote']},
+  {image:'assets/images/banners/banner_4.jpeg',alt:'',cta:['Get an instant quote','#quote']}
 ];
 $('#track').innerHTML=SL.map((s,i)=>s.image
   ?`<div class="slide image-slide" role="group" aria-roledescription="slide" aria-label="${i+1} of ${SL.length}"><a class="banner-image-link" href="${s.cta[1]}" aria-label="${s.cta[0]}"><img src="${s.image}" alt="${s.alt}" width="2400" height="800" fetchpriority="high"></a></div>`
