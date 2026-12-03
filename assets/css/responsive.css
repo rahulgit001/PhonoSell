@@ -1,0 +1,14 @@
+/* Shared responsive overrides. Section-specific breakpoints stay with their section stylesheets. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Keep the footer readable on narrow mobile screens. */
+@media (max-width: 420px) {
+  .fgrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,103 @@
+<!-- Main selling offer and quote form -->
+      <section class="hero" id="sell">
+        <div class="wrap hero-grid">
+          <div>
+            <h1>Sell old phones, laptops and more for instant cash</h1>
+            <p class="lead">
+              Get a price in seconds. We pick up from your door, wipe your data,
+              and pay you the same day.
+            </p>
+            <a class="btn" href="#quote">Get my price</a>
+            <div class="chips" id="quick"></div>
+            <div class="trust">
+              <div class="trust-stat">
+                <b data-n="4.8" data-d="1">0</b>
+                <span>Verified rating</span>
+              </div>
+              <div class="trust-stat">
+                <b data-n="100" data-s="Cr+" data-p="₹">0</b>
+                <span>Paid out</span>
+              </div>
+              <div class="trust-stat">
+                <b data-n="50" data-s="k+">0</b>
+                <span>Happy customers</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="quote" id="quote">
+            <h3>Get a quick quote?</h3>
+            <p class="sub">Three taps to a price.</p>
+            <div
+              class="cats"
+              id="cats"
+              role="radiogroup"
+              aria-label="Category"
+            ></div>
+            <label for="model">Model</label>
+            <div class="model-select-wrap">
+              <input
+                id="modelSearchQuote"
+                type="search"
+                placeholder="Type model name..."
+                autocomplete="off"
+                aria-label="Search and choose a model"
+                aria-controls="modelQuoteSuggestions"
+                aria-expanded="false"
+              />
+              <select id="model" aria-label="Choose model"></select>
+              <div class="model-quote-suggestions" id="modelQuoteSuggestions" role="listbox" hidden></div>
+            </div>
+            <label for="storage">Storage</label>
+            <select id="storage"></select>
+            <div class="price">
+              <div>
+                <small>Your instant price</small><strong id="pv">₹0</strong>
+              </div>
+              <button
+                class="btn quote-sell-btn"
+                id="sellGo"
+                type="button"
+              >
+                Sell this
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+
+      <!-- Selling process -->
+      <section id="how">
+        <div class="wrap">
+          <div class="sec-head">
+            <div>
+              <h2>How PhonoSell works</h2>
+              <p>No bargaining. The price you see is the price you get.</p>
+            </div>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" height="48px" width="48px" fill="#0a5a3a"><path d="M13,46q-1.24,0-2.12-0.88T10,43V5q0-1.2 0.9-2.1T13,2H34.9q1.24,0 2.12,0.88T37.9,5v7.5q0.9,0.15 1.5,0.85T40,14.93v3.72q0,0.95-0.6,1.65t-1.5,0.85V43q0,1.24-0.88,2.12T34.9,46H13Zm0-3H34.9V5H13V43Zm0,0V5V43Zm12-4.45q0.45-0.45 0.45-1.05T25,36.45T23.95,36T22.9,36.45T22.45,37.5t0.45,1.05T23.95,39T25,38.55Z"/></svg>
+              <h3>Choose Your Device</h3>
+              <p>
+                Select your mobile model and Storage to get an instant price.
+              </p>
+            </div>
+            <div class="step">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" height="48px" width="48px" fill="#0a5a3a"><path d="M9.4,38.2q-1.6-1.8-1.35-4.25h-5l0.65-3H9.3q0.75-0.9 1.82-1.43T13.5,29t2.38,0.52t1.82,1.43h9.9L32.2,11H13.3l0.65-3h22L34,16.5h6.25l5.7,7.6L44,33.95H40q0.25,2.45-1.38,4.25T34.5,40t-4.1-1.8t-1.35-4.25H19q0.25,2.45-1.38,4.25T13.5,40T9.4,38.2ZM31.7,26.5H42.45l0.3-1.65l-4-5.35H33.3l-1.6,7ZM32.2,11L27.6,30.95l0.4-1.8L32.2,11ZM7,25.65V20H3l6-9.6V16h4L7,25.65ZM13.5,37q1.05,0 1.78-0.75T16,34.5q0-1.05-0.72-1.77T13.5,32q-1,0-1.75,0.73T11,34.5q0,1 0.75,1.75T13.5,37Zm21,0q1.05,0 1.77-0.75T37,34.5q0-1.05-0.73-1.77T34.5,32q-1,0-1.75,0.73T32,34.5q0,1 0.75,1.75T34.5,37Z"/></svg>
+              <h3>Book Free Pickup</h3>
+              <p>
+                schedule a convenient doorstep pickup at your preferred time.
+              </p>
+            </div>
+            <div class="step">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" height="48px" width="48px" fill="#0a5a3a"><path d="M26.55,35H30.8V34.85L22.65,26.1l0.05-0.15h0.25q2.65,0 4.57-1.5t2.32-4H31.8V18.1h-2q-0.15-0.75-0.5-1.45t-0.8-1.3h3.3V13H16.2v2.35h6.6q1.7,0 2.68,0.75t1.32,2H16.2v2.35H26.8q-0.25,1.3-1.27,2.13T22.65,23.4h-4.3v2.7l8.2,8.9ZM24,44q-4.1,0-7.75-1.58t-6.38-4.3t-4.3-6.38T4,24q0-4.15 1.58-7.8t4.3-6.35t6.38-4.28T24,4q4.15,0 7.8,1.57t6.35,4.28t4.28,6.35T44,24q0,4.1-1.57,7.75t-4.28,6.38t-6.35,4.3T24,44Zm0-3q7.1,0 12.05-4.98T41,24q0-7.1-4.95-12.05T24,7q-7.05,0-12.02,4.95T7,24q0,7.05 4.98,12.02T24,41Zm0-17Z"/></svg>
+              <h3>Get paid instantly</h3>
+              <p>
+                Receive your payment directly into your UPI or bank account.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>

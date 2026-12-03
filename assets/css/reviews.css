@@ -1,0 +1,329 @@
+/* Reviews section styles */
+
+/* Customer reviews and review form */
+.review-section {
+  padding: 58px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--mint) 28%, transparent), transparent 45%),
+    var(--card);
+}
+.review-heading {
+  margin-bottom: 18px;
+  text-align: center;
+}
+.review-heading .eyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--green-d);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+}
+.review-heading h2 {
+  font-size: var(--fs-h2);
+  letter-spacing: -0.045em;
+}
+.review-heading p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: var(--fs-section);
+}
+.review-rating-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+.review-rating-stars {
+  color: #f5a524;
+  letter-spacing: 3px;
+  font-size: 1.1rem;
+}
+.review-rating-summary strong {
+  font-size: 1.05rem;
+}
+.review-rating-summary small {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.review-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.review-control {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(16, 53, 36, 0.05);
+}
+.review-control:hover {
+  border-color: var(--green);
+  color: var(--green-d);
+}
+.review-control:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+.review-feature {
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+.review-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg);
+  box-shadow: 0 10px 26px rgba(16, 53, 36, 0.05);
+}
+.review-write-btn {
+  min-height: 42px;
+  padding: 8px 14px;
+  font-size: 0.82rem;
+}
+.review-list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 24px) / 3);
+  gap: 12px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+.review-list::-webkit-scrollbar {
+  display: none;
+}
+.review-empty {
+  display: flex;
+  min-height: 220px;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg);
+  padding: 20px;
+  text-align: left;
+}
+.review-empty > span {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--mint);
+  color: #f5a524;
+  font-size: 1.4rem;
+}
+.review-empty b {
+  display: block;
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+.review-empty p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: var(--fs-card);
+}
+.review-card {
+  min-height: 220px;
+  padding: 22px;
+  scroll-snap-align: start;
+}
+.review-demo-card {
+  border-style: dashed;
+  background:
+    linear-gradient(135deg, var(--bg), color-mix(in srgb, var(--mint) 24%, var(--bg)));
+}
+.review-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.review-avatar {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--mint);
+  color: var(--green-d);
+  font-family: var(--head);
+  font-size: 1rem;
+  font-weight: 800;
+}
+.review-person {
+  min-width: 0;
+}
+.review-person b {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.review-person small {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--green-d);
+  font-size: 0.66rem;
+}
+.review-card-stars {
+  display: block;
+  margin-top: 14px;
+  color: #f5a524;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+.review-card p {
+  margin: 14px 0;
+  color: var(--ink);
+  font-size: var(--fs-card);
+  line-height: 1.55;
+}
+.review-card small {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+.review-dialog {
+  width: min(480px, calc(100% - 32px));
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+  color: var(--ink);
+  padding: 0;
+  box-shadow: 0 24px 70px rgba(5, 18, 12, 0.24);
+}
+.review-dialog::backdrop {
+  background: rgba(5, 18, 12, 0.58);
+  backdrop-filter: blur(5px);
+}
+.review-form {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+.review-form h2 {
+  font-size: clamp(1.5rem, calc(1.3rem + 0.55vw), 2rem);
+}
+.review-form > p {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.review-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.review-field label,
+.review-rating-field legend {
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+.review-field input,
+.review-field textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  padding: 10px 12px;
+}
+.review-field input {
+  height: 44px;
+}
+.review-field textarea {
+  resize: vertical;
+}
+.review-field input:focus,
+.review-field textarea:focus {
+  border-color: var(--green);
+  outline: 3px solid color-mix(in srgb, var(--green) 14%, transparent);
+}
+.review-rating-field {
+  border: 0;
+  padding: 0;
+}
+.review-rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 2px;
+  margin-top: 4px;
+}
+.review-rating input {
+  position: absolute;
+  opacity: 0;
+}
+.review-rating label {
+  color: var(--line);
+  cursor: pointer;
+  font-size: 1.55rem;
+  line-height: 1;
+}
+.review-rating input:checked ~ label,
+.review-rating label:hover,
+.review-rating label:hover ~ label {
+  color: #f5a524;
+}
+.review-submit {
+  width: 100%;
+  margin-top: 2px;
+}
+
+/* Shared review cards */
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.rev {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 20px;
+}
+.stars {
+  color: var(--amber);
+  letter-spacing: 2px;
+}
+.rev p {
+  margin: 8px 0 12px;
+}
+.rev small {
+  color: var(--muted);
+}
+
+/* Call-to-action section */
+.cta {
+  background: var(--green-d);
+  color: #fff;
+  border-radius: 28px;
+  padding: 48px 32px;
+  text-align: center;
+}
+.cta h2 {
+  font-size: var(--fs-h2);
+  margin-bottom: 12px;
+}
+.cta .btn {
+  background: var(--amber);
+  color: #10211b;
+  margin-top: 16px;
+}

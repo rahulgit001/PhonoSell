@@ -1,0 +1,55 @@
+/* Products section styles */
+
+/* Popular phone and tablet models */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 14px;
+}
+.tile {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 18px 10px;
+  text-align: center;
+  font-weight: 500;
+  transition: border-color 0.15s;
+}
+.tile:hover {
+  border-color: var(--green);
+}
+.tile span {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+.tile em {
+  display: block;
+  font-style: normal;
+  font-size: 0.7rem;
+  color: var(--green);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* Product image container */
+
+.prod .img{
+  width: 100%;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #f8f8f8;
+  border-radius: 10px;
+}
+.prod .img img,
+.prod .img .brand_img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+}

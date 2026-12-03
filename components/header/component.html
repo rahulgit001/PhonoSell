@@ -1,0 +1,117 @@
+<!-- Promotion strip -->
+    <div class="promo">
+      Refer a friend and you both get <b>₹100</b>. Free doorstep pickup,
+      same-day payment. Need help?
+      <a
+        href="https://wa.me/917766071191"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <b>Click here</b>
+      </a>
+    </div>
+
+    <!-- Main header -->
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="#"><i></i><span>PhonoSell</span></a>
+        <div class="search">
+          <input
+            id="q"
+            type="search"
+            placeholder="Search iPhone 13, MacBook Air…"
+            autocomplete="off"
+            aria-label="Search devices"
+          />
+          <div class="suggest" id="sg"></div>
+        </div>
+        <div class="icons">
+          <a class="header-phone" href="tel:+917766071191"> +91 77660 71191 </a>
+          <a
+            class="header-whatsapp"
+            href="https://wa.me/917766071191"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat with PhonoSell on WhatsApp"
+            title="Chat on WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3ZM12.1 21.6c-1.7 0-3.3-.5-4.8-1.3l-.3-.2-3.9 1 1-3.8-.2-.3a9.7 9.7 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.9 9.8Zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-1 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3Z"
+              />
+            </svg>
+          </a>
+
+          <a class="header-shortcut" href="#faq" aria-label="FAQ">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                d="M16 4.5c-6.1 0-11 4.1-11 9.2 0 2.8 1.6 5.3 4.2 7l-.7 5.3 5.1-3.1c.8.1 1.6.2 2.4.2 6.1 0 11-4.1 11-9.2s-4.9-9.4-11-9.4Z"
+              />
+              <path
+                d="M13.2 12.2a2.9 2.9 0 0 1 5.7.7c0 2-2.9 2.2-2.9 4.1M16 20.8v.1"
+              />
+            </svg>
+            <span>FAQ</span>
+          </a>
+          <a class="header-shortcut" href="#seo-guide" aria-label="About PhonoSell">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <circle cx="16" cy="16" r="11.5" />
+              <path d="M16 14.2v7M16 10.5v.1" />
+            </svg>
+            <span>About</span>
+          </a>
+          <button class="btn ghost sm signin-btn" id="signinBtn" type="button">
+            Sign in
+          </button>
+          <button
+            class="icon theme-toggle"
+            id="theme"
+            type="button"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode"
+          >
+            ☾
+          </button>
+          <!-- <a class="btn sm hide-sm" href="#sell">Sell now</a> -->
+        </div>
+      </div>
+    </header>
+<!-- Sign-in dialog -->
+    <dialog
+      class="signin-dialog"
+      id="signinDialog"
+      aria-labelledby="signinTitle"
+    >
+      <form class="signin-form" id="signinForm">
+        <button
+          class="dialog-close"
+          id="signinClose"
+          type="button"
+          aria-label="Close sign in"
+        >
+          ×
+        </button>
+        <span class="dialog-kicker">WELCOME TO PHONOSELL</span>
+        <h2 id="signinTitle">Sign in to your account</h2>
+        <p>Enter your mobile number to continue securely.</p>
+        <label for="signinPhone">Mobile number</label>
+        <div class="phone-input">
+          <span>+91</span>
+          <input
+            id="signinPhone"
+            type="tel"
+            inputmode="numeric"
+            autocomplete="tel-national"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            placeholder="10-digit mobile number"
+            required
+          />
+        </div>
+        <button class="btn signin-submit" type="submit">Continue</button>
+        <p class="signin-note" id="signinNote" role="status" aria-live="polite">
+          OTP sign-in is not connected yet. Call or WhatsApp us at
+          <a href="tel:+917766071191">+91 77660 71191</a>.
+        </p>
+      </form>
+    </dialog>

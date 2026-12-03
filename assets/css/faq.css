@@ -1,0 +1,18 @@
+/* Faq section styles */
+
+/* FAQ accordion */
+details {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 16px 20px;
+  margin-bottom: 10px;
+}
+summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+details p {
+  margin-top: 10px;
+  color: var(--muted);
+}

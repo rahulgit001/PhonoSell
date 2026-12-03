@@ -1,0 +1,55 @@
+<!-- Customer reviews -->
+      <section class="review-section" id="reviews">
+        <div class="wrap">
+          <div class="review-heading">
+            <span class="eyebrow">CUSTOMER REVIEWS</span>
+            <h2>Customers Love the PhonoSell Experience</h2>
+            <p>What people say after selling their devices with PhonoSell</p>
+            <div class="review-rating-summary">
+              <span class="review-rating-stars" aria-hidden="true">★★★★★</span>
+              <strong id="reviewAverage">0.0</strong>
+              <small id="reviewCount">(0 reviews)</small>
+            </div>
+          </div>
+          <div class="review-controls">
+            <button class="review-control" id="reviewPrev" type="button" aria-label="Previous reviews">← Back</button>
+            <button class="review-control" id="reviewNext" type="button" aria-label="Next reviews">Next →</button>
+          </div>
+          <div class="review-feature">
+            <div class="review-list" id="reviewList" aria-live="polite"></div>
+          </div>
+          <button class="btn review-write-btn" id="reviewOpen" type="button">Write a review</button>
+        </div>
+      </section>
+<!-- Review submission dialog -->
+    <dialog class="review-dialog" id="reviewDialog" aria-labelledby="reviewDialogTitle">
+      <form class="review-form" id="reviewForm">
+        <button class="dialog-close" id="reviewClose" type="button" aria-label="Close review form">×</button>
+        <span class="dialog-kicker">SHARE YOUR EXPERIENCE</span>
+        <h2 id="reviewDialogTitle">Write a customer review</h2>
+        <p>Only locally submitted reviews appear on this page.</p>
+        <div class="review-field">
+          <label for="reviewName">Name</label>
+          <input id="reviewName" name="name" maxlength="40" required autocomplete="name" />
+        </div>
+        <div class="review-field">
+          <label for="reviewCity">City</label>
+          <input id="reviewCity" name="city" maxlength="40" required autocomplete="address-level2" />
+        </div>
+        <fieldset class="review-rating-field">
+          <legend>Rating</legend>
+          <div class="review-rating" id="reviewRating">
+            <input type="radio" name="rating" id="rating5" value="5" required /><label for="rating5" aria-label="5 stars">★</label>
+            <input type="radio" name="rating" id="rating4" value="4" /><label for="rating4" aria-label="4 stars">★</label>
+            <input type="radio" name="rating" id="rating3" value="3" /><label for="rating3" aria-label="3 stars">★</label>
+            <input type="radio" name="rating" id="rating2" value="2" /><label for="rating2" aria-label="2 stars">★</label>
+            <input type="radio" name="rating" id="rating1" value="1" /><label for="rating1" aria-label="1 star">★</label>
+          </div>
+        </fieldset>
+        <div class="review-field">
+          <label for="reviewText">Your experience</label>
+          <textarea id="reviewText" name="review" maxlength="240" required rows="4"></textarea>
+        </div>
+        <button class="btn review-submit" type="submit">Submit review</button>
+      </form>
+    </dialog>
