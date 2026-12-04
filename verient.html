@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f7a4f" />
+    <meta
+      name="description"
+      content="Choose your iPhone storage and get an instant resale estimate with PhonoSell."
+    />
+    <title>Choose Your iPhone Variant | PhonoSell</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/navigation.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/verient.css" />
+    <script src="assets/js/variant.js" defer></script>
+  </head>
+  <body>
+    <div id="header-root"></div>
+    <div id="navbar-root"></div>
+
+    <main class="variant-page">
+      <div class="variant-container">
+        <nav class="variant-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="model.html">Apple</a>
+          <span aria-hidden="true">/</span>
+          <span id="variantBreadcrumb" aria-current="page">Choose variant</span>
+        </nav>
+
+        <section class="variant-layout" aria-labelledby="variantTitle">
+          <div class="variant-product">
+            <div class="variant-product-copy">
+              <span class="variant-eyebrow">YOUR DEVICE, FAIRLY VALUED</span>
+              <h1 id="variantTitle">Choose your iPhone variant</h1>
+              <p class="variant-description">
+                Select the storage capacity that matches your phone to see its
+                estimated resale value.
+              </p>
+              <a class="variant-change-link" href="model.html">
+                <span aria-hidden="true">←</span> Change iPhone model
+              </a>
+            </div>
+
+            <div class="variant-device-stage" aria-label="Apple iPhone">
+              <span class="variant-stage-label">PHONOSELL DEVICE CHECK</span>
+              <span class="variant-orbit variant-orbit-one" aria-hidden="true"></span>
+              <span class="variant-orbit variant-orbit-two" aria-hidden="true"></span>
+              <img
+                class="variant-device-image"
+                src="assets/images/brands/apple_mobile.webp"
+                alt="Apple iPhone"
+                width="240"
+                height="240"
+              />
+              <div class="variant-device-caption">
+                <span class="variant-status-dot" aria-hidden="true"></span>
+                <span id="variantDeviceName">Your iPhone</span>
+              </div>
+            </div>
+
+            <div class="variant-trust-row" aria-label="Selling benefits">
+              <span><b aria-hidden="true">✓</b> Free doorstep pickup</span>
+              <span><b aria-hidden="true">✓</b> Secure device check</span>
+              <span><b aria-hidden="true">✓</b> Same-day payment</span>
+            </div>
+          </div>
+
+          <aside class="variant-quote" aria-labelledby="variantQuoteTitle">
+            <div class="variant-quote-heading">
+              <span class="variant-step">STEP 01</span>
+              <span class="variant-kicker">DEVICE DETAILS</span>
+              <h2 id="variantQuoteTitle">Select your storage</h2>
+              <p>Choose the capacity shown in your iPhone settings.</p>
+            </div>
+
+            <div
+              class="variant-storage-options"
+              id="variantStorageOptions"
+              role="radiogroup"
+              aria-label="iPhone storage capacity"
+            ></div>
+
+            <div class="variant-quote-divider"></div>
+
+            <div class="variant-price-row">
+              <div>
+                <span class="variant-price-label">Estimated resale value</span>
+                <span class="variant-price-note">Final offer confirmed at pickup</span>
+              </div>
+              <strong class="variant-price" id="variantPrice" aria-live="polite">₹—</strong>
+            </div>
+
+            <button class="variant-cta" id="variantSell" type="button" disabled>
+              Continue with this device
+              <span aria-hidden="true">→</span>
+            </button>
+            <p class="variant-error" id="variantError" role="alert" hidden></p>
+            <p class="variant-quote-footnote">
+              No obligation. You can decline the final offer after inspection.
+            </p>
+          </aside>
+        </section>
+
+        <section class="variant-process" id="how" aria-labelledby="variantProcessTitle">
+          <div class="variant-process-heading">
+            <span class="variant-kicker">SIMPLE FROM START TO FINISH</span>
+            <h2 id="variantProcessTitle">A better way to sell your iPhone</h2>
+            <p>Know what to expect at every step, with no pressure to accept.</p>
+          </div>
+          <ol class="variant-process-list">
+            <li>
+              <span class="variant-process-index">01</span>
+              <div>
+                <h3>Choose your device</h3>
+                <p>Confirm the model and storage to see your estimate.</p>
+              </div>
+            </li>
+            <li>
+              <span class="variant-process-index">02</span>
+              <div>
+                <h3>Arrange a free pickup</h3>
+                <p>Pick a convenient time for a verified local partner.</p>
+              </div>
+            </li>
+            <li>
+              <span class="variant-process-index">03</span>
+              <div>
+                <h3>Get paid after verification</h3>
+                <p>Review the inspection and receive payment once confirmed.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="variant-assurance" aria-label="PhonoSell promise">
+          <span class="variant-assurance-mark" aria-hidden="true">P</span>
+          <div>
+            <h2>A clear offer, with you in control.</h2>
+            <p>
+              The estimate is based on your selected model and storage. We
+              inspect the device in person before confirming the final offer,
+              and you can choose whether to proceed.
+            </p>
+          </div>
+          <a href="tel:+917766071191">Questions? Call us <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </main>
+
+    <div id="footer-root"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="assets/js/component-loader.js"></script>
+  </body>
+</html>

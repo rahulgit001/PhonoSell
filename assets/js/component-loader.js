@@ -47,6 +47,8 @@ async function initializeComponents() {
     for (const component of activeComponents) {
       await loadScript(`assets/js/${component.script}.js`);
     }
+    window.phonosellComponentsReady = true;
+    window.dispatchEvent(new Event('phonosell:components-ready'));
   } catch (error) {
     console.error(error);
   }

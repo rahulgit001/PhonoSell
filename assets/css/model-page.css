@@ -8,13 +8,13 @@
 .model-shell {
   width: min(1180px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 18px 0 76px;
+  /* padding: 18px 0 76px; */
 }
 
 .model-page #hero-banner-root .slider,
 .model-page #hero-banner-root .slider.image-active {
   width: 100%;
-  margin: 8px 0 16px;
+  /* margin: 8px 0 16px; */
 }
 
 .model-page #hero-banner-root .slider.image-active .slide.image-slide {
@@ -25,7 +25,7 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  min-height: 42px;
+  min-height: 8px;
   color: var(--muted);
   font-size: 0.78rem;
 }
@@ -290,13 +290,13 @@
   box-shadow: 0 10px 24px rgba(16, 53, 36, 0.12);
 }
 
-.model-catalog { padding: 68px 0 36px; }
+.model-catalog { padding: 8px 0 6px; }
 .model-section-heading {
   display: flex;
   align-items: end;
   justify-content: space-between;
   gap: 24px;
-  margin-bottom: 20px;
+  margin-bottom: 8px;
 }
 .model-section-heading h2,
 .model-faq-heading h2,
@@ -350,7 +350,7 @@
 .model-card {
   position: relative;
   display: flex;
-  height: 258px;
+  /* height: 258px; */
   min-width: 0;
   flex-direction: column;
   align-items: center;
@@ -366,7 +366,7 @@
   bottom: 0;
   left: 0;
   height: 3px;
-  background: var(--green);
+  /* background: var(--green); */
   content: "";
   transform: scaleX(0);
   transform-origin: left;
@@ -374,7 +374,7 @@
 }
 .model-card:hover {
   transform: translateY(-5px);
-  border-color: color-mix(in srgb, var(--green) 38%, var(--line));
+  /* border-color: color-mix(in srgb, var(--green) 38%, var(--line)); */
   box-shadow: 0 18px 34px rgba(16, 53, 36, 0.11);
 }
 .model-card:hover::after { transform: scaleX(1); }
@@ -568,19 +568,19 @@
 .model-safety-card li::before { position: absolute; left: 0; color: var(--green); content: "✓"; font-weight: 800; }
 
 .model-seo-content {
-  padding: clamp(52px, 7vw, 88px) 20px;
+  /* padding: clamp(52px, 7vw, 88px) 20px;
   border-top: 1px solid var(--line);
   background:
     linear-gradient(135deg, color-mix(in srgb, var(--mint) 24%, transparent), transparent 38%),
-    var(--card);
+    var(--card); */
   scroll-margin-top: 96px;
 }
 .model-seo-content .phonosell-seo-container {
   width: min(100%, 1180px);
-  padding: clamp(22px, 5vw, 52px);
-  border: 1px solid var(--line);
+  /* padding: clamp(22px, 5vw, 52px); */
+  /* border: 1px solid var(--line); */
   border-radius: 12px 32px 12px 32px;
-  background: var(--card);
+  /* background: var(--card); */
 }
 .model-seo-content .phonosell-seo-title {
   max-width: 760px;

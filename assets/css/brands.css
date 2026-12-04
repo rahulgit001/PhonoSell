@@ -277,7 +277,7 @@
 }
 @media (min-width: 901px) {
   .popular-brand-tile:nth-child(5):nth-last-child(2) {
-    grid-column-start: 2;
+    /* grid-column-start: 2; */
   }
 }
 @media (max-width: 700px) {

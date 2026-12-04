@@ -53,9 +53,9 @@
 }
 
 .phonosell-seo-content {
-  padding: clamp(52px, 7vw, 88px) 20px;
-  border-top: 1px solid var(--line);
-  background:
+  /* padding: clamp(52px, 7vw, 88px) 20px; */
+  /* border-top: 1px solid var(--line); */
+  /* background: */
     linear-gradient(135deg, color-mix(in srgb, var(--mint) 24%, transparent), transparent 38%),
     var(--card);
   scroll-margin-top: 96px;
@@ -63,7 +63,7 @@
 .phonosell-seo-container {
   width: min(100%, 1180px);
   margin: 0 auto;
-  padding: clamp(18px, 5vw, 52px);
+  padding: clamp(8px, 2vw, 10px);
 }
 .phonosell-seo-kicker {
   display: inline-block;

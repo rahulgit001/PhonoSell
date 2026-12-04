@@ -18,7 +18,7 @@
   text-underline-offset: 3px;
 }
 header {
-  position: sticky;
+  /* position: sticky; */
   top: 0;
   z-index: 20;
   background: color-mix(in srgb, var(--bg) 85%, transparent);
