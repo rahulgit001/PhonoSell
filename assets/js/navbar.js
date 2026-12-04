@@ -56,11 +56,12 @@ const MENU=[
  {n:'Track Your Order',href:'#reviews'}
 ];
 const menu=$('#menu');
+const quoteTarget=document.getElementById('quote')?'#quote':'index.html#quote';
 MENU.forEach(m=>{
   const li=document.createElement('li');
   if(m.links){
     li.innerHTML=`<button type="button" class="top" aria-expanded="false" aria-haspopup="true">${m.n}<i>⌄</i></button>
-      <div class="mega"><div class="wrap mg"><ul>${m.links.map(([label,url])=>`<li><a class="l" href="${url}">${label}</a></li>`).join('')}</ul></div></div>`;
+      <div class="mega"><div class="wrap mg"><ul>${m.links.map(([label,url])=>`<li><a class="l" href="${url==='#quote'?quoteTarget:url}">${label}</a></li>`).join('')}</ul></div></div>`;
   }else{
     li.innerHTML=`<a class="top nav-link" href="${m.href}">${m.n}</a>`;
   }

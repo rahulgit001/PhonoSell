@@ -36,11 +36,15 @@ async function initializeComponents() {
   try {
     await loadScript('assets/js/common.js');
 
-    for (const component of COMPONENTS) {
+    const activeComponents = COMPONENTS.filter((component) =>
+      document.querySelector(component.root)
+    );
+
+    for (const component of activeComponents) {
       await loadComponentMarkup(component);
     }
 
-    for (const component of COMPONENTS) {
+    for (const component of activeComponents) {
       await loadScript(`assets/js/${component.script}.js`);
     }
   } catch (error) {

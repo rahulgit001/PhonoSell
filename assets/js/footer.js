@@ -1,4 +1,7 @@
 /* Footer section behavior */
 (() => {
-// Footer links use native navigation.
+if(document.getElementById('quote'))return;
+document.querySelectorAll('footer a[href="#quote"]').forEach(link=>{
+  link.href='index.html#quote';
+});
 })();
